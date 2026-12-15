@@ -1,0 +1,395 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #0a0a0a;
+  color: #f5f5f5;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+}
+
+.bar-top {
+  background-color: #111111;
+  border-bottom: 2px solid #ff2a2a;
+  padding: 16px 7%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.8);
+}
+
+.muscle-up {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.grip-icon {
+  font-size: 1.5rem;
+}
+
+.muscle-up h1 {
+  font-size: 1.6rem;
+  font-weight: 900;
+  letter-spacing: 2px;
+  color: #ffffff;
+}
+
+.muscle-up h1 span {
+  color: #ff2a2a;
+}
+
+.kip-nav {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.kip-nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 700;
+  padding: 8px 18px;
+  border: 1.5px solid #ff2a2a;
+  border-radius: 50px;
+  background-color: #161616;
+  transition: all 0.25s ease;
+}
+
+.kip-nav a:hover {
+  background-color: #ff2a2a;
+  color: #ffffff;
+  box-shadow: 0 0 15px rgba(255, 42, 42, 0.6);
+  transform: translateY(-2px);
+}
+
+.full-planche {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 60px 7%;
+  border-bottom: 1px solid #222222;
+}
+
+.planche-lean {
+  max-width: 580px;
+}
+
+.chalk-badge {
+  display: inline-block;
+  background-color: rgba(255, 42, 42, 0.15);
+  color: #ff2a2a;
+  border: 1px solid #ff2a2a;
+  padding: 5px 14px;
+  border-radius: 50px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  margin-bottom: 16px;
+}
+
+.planche-lean h2 {
+  font-size: 2.9rem;
+  font-weight: 900;
+  line-height: 1.15;
+  margin-bottom: 18px;
+}
+
+.planche-lean h2 span {
+  color: #ff2a2a;
+}
+
+.planche-lean > p {
+  color: #cccccc;
+  font-size: 1.05rem;
+  margin-bottom: 22px;
+}
+
+.l-sit-box {
+  background-color: #141414;
+  border-left: 4px solid #ff2a2a;
+  padding: 16px 20px;
+  border-radius: 8px;
+  margin-bottom: 26px;
+}
+
+.l-sit-box h3 {
+  color: #ff2a2a;
+  font-size: 1rem;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.l-sit-box p {
+  color: #bbbbbb;
+  font-size: 0.92rem;
+}
+
+.flag-actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.btn-hefesto {
+  background-color: #ff2a2a;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 800;
+  padding: 13px 26px;
+  border-radius: 50px;
+  transition: all 0.25s ease;
+  box-shadow: 0 0 18px rgba(255, 42, 42, 0.45);
+}
+
+.btn-hefesto:hover {
+  background-color: #e01e1e;
+  transform: translateY(-2px);
+}
+
+.btn-hollow {
+  border: 1.5px solid #ffffff;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 700;
+  padding: 13px 26px;
+  border-radius: 50px;
+  transition: all 0.25s ease;
+}
+
+.btn-hollow:hover {
+  border-color: #ff2a2a;
+  color: #ff2a2a;
+}
+
+.human-flag {
+  text-align: center;
+  max-width: 360px;
+}
+
+.human-flag img {
+  width: 100%;
+  border-radius: 14px;
+  border: 2px solid #ff2a2a;
+  box-shadow: 0 0 30px rgba(255, 42, 42, 0.35);
+  background-color: #141414;
+}
+
+.flag-hold {
+  margin-top: 10px;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  color: #ff2a2a;
+}
+
+.front-lever {
+  padding: 60px 7%;
+  border-bottom: 1px solid #1c1c1c;
+}
+
+.lever-head {
+  margin-bottom: 34px;
+}
+
+.lever-head h2 {
+  font-size: 2.1rem;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+.lever-head h2 span {
+  color: #ff2a2a;
+}
+
+.lever-head p {
+  color: #a3a3a3;
+  margin-top: 6px;
+}
+
+.iron-cross {
+  display: flex;
+  flex-direction: row;
+  gap: 34px;
+}
+
+.handstand, .maltese, .back-lever {
+  background-color: #131313;
+  border: 1.5px solid #262626;
+  border-radius: 14px;
+  padding: 24px;
+  transition: all 0.25s ease;
+}
+
+.handstand:hover, .maltese:hover, .back-lever:hover {
+  border-color: #ff2a2a;
+  box-shadow: 0 0 22px rgba(255, 42, 42, 0.25);
+  transform: translateY(-4px);
+}
+
+.tuck-tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  padding: 4px 12px;
+  border-radius: 50px;
+  margin-bottom: 12px;
+}
+
+.tuck-easy {
+  background-color: rgba(34, 197, 94, 0.15);
+  color: #4ade80;
+  border: 1px solid #4ade80;
+}
+
+.tuck-mid {
+  background-color: rgba(250, 204, 21, 0.15);
+  color: #ff2a2a;
+  border: 1px solid #ff2a2a;
+}
+
+.tuck-hard {
+  background-color: rgba(255, 42, 42, 0.15);
+  color: #ff2a2a;
+  border: 1px solid #ff2a2a;
+}
+
+.handstand h3, .victorian h3, .back-lever h3 {
+  font-size: 1.35rem;
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+.handstand p, .victorian p, .back-lever p {
+  color: #b3b3b3;
+  font-size: 0.95rem;
+  margin-bottom: 16px;
+}
+
+.max-hold {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #facc15;
+  margin-bottom: 16px;
+}
+
+.pull-link {
+  display: inline-block;
+  color: #ff2a2a;
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 0.9rem;
+}
+
+.pull-link:hover {
+  text-decoration: underline;
+}
+
+.maltese {
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.straddle-frame {
+  width: 100%;
+  height: 220px;
+  background-color: #050505;
+  border-bottom: 1.5px solid #262626;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.straddle-frame img {
+  width: 100%;
+  height: 100%;
+}
+
+.victorian {
+  padding: 24px;
+}
+
+.dragon-flag {
+  background-color: #0d0d0d;
+  border: 1px solid #2a2a2a;
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin-bottom: 16px;
+}
+
+.dragon-flag summary {
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: #f5f5f5;
+}
+
+.dragon-flag ul {
+  list-style: none;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #222222;
+}
+
+.dragon-flag li {
+  font-size: 0.88rem;
+  color: #cccccc;
+  padding: 4px 0;
+}
+
+.back-lever {
+  text-decoration: none;
+  display: block;
+}
+
+.back-lever span {
+  color: #ff2a2a;
+  font-weight: 800;
+  font-size: 0.9rem;
+}
+
+.dead-hang {
+  text-align: center;
+  padding: 28px 7%;
+  background-color: #080808;
+  color: #888888;
+  font-size: 0.9rem;
+}
+
+.dead-hang span {
+  color: #ff2a2a;
+}
+
+@media (max-width: 820px) {
+  .full-planche {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .flag-actions {
+    justify-content: center;
+  }
+
+  .bar-top {
+    flex-direction: column;
+    gap: 14px;
+  }
+}
+
+img {
+  width: 5px;
+  height: auto;
+}
